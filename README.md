@@ -1,5 +1,6 @@
 <h1 align="center">Compiling Operational Knowledge for Dynamic Assortment: LLM-Guided Policy Learning under Resource Constraints</h1>
 <p align="center">
+  <a href="#motivation">Motivation</a> ·
   <a href="#overview">Overview</a> ·
   <a href="#data">Data</a> ·
   <a href="results/README.md">Tables</a> ·
@@ -7,9 +8,20 @@
   <a href="experiment/README.md">Experiment code</a>
 </p>
 
-## Overview
+## Motivation
 
-Dynamic assortment policies spend scarce resources across successive customer requests. Expedia hotel inventory is consumed on booking. KuaiSearch exposure capacity is consumed on display. In both settings, a decision changes the resources available to serve later requests.
+![Sequential assortment decisions in Expedia hotel booking and KuaiSearch product search](assets/motivation.png)
+
+*Figure 1 from the manuscript. Sequential Assortment Decisions and Resource Updates.*
+
+For each incoming request, the platform chooses which options to display. The two settings differ in when that choice consumes a scarce resource.
+
+- **Expedia (left).** A booking consumes one unit of the booked hotel's room inventory. If the customer makes no booking, inventory stays the same.
+- **KuaiSearch (right).** Every displayed product consumes one unit of its own exposure budget, even if the customer buys nothing.
+
+These updates determine what the platform can offer on later requests. The policy therefore balances the expected revenue from the current request against the value of preserving capacity for future requests.
+
+## Overview
 
 The framework uses an LLM during offline development to propose executable programs. The **Global State Builder (S)** enriches the policy input with relationships among demand, remaining resources, and available candidates. The **Local Reward Reshaper (R)** provides auxiliary feedback during training. At inference, the trained policy uses S and a feasibility mask to select the assortment.
 
