@@ -1,4 +1,4 @@
-<h1 align="center">Large Language Models for Dynamic Assortment: A Knowledge-Guided Learning Approach</h1>
+<h1 align="center">Compiling Operational Knowledge for Dynamic Assortment: LLM-Guided Policy Learning under Resource Constraints</h1>
 <p align="center">
   <a href="#overview">Overview</a> ·
   <a href="#data">Data</a> ·
@@ -24,6 +24,6 @@ The experiments cover nine settings built from Expedia and KuaiSearch-Lite. The 
 | [`scripts/`](scripts/) | Table rendering |
 | [`experiment/`](experiment/) | Selected implementation modules and a CPU example |
 
-The [results index](results/README.md) follows the current RQ1–RQ3 manuscript. The [reproduction notebook](reproduce_results.ipynb) reads the CSVs and displays the tables. The implementation covers feasible assortment selection, A2C updates, customer-response evaluation, and resource accounting.
+The [results index](results/README.md) lists Tables 1–8 from the main text of the manuscript. The [reproduction notebook](reproduce_results.ipynb) reads the CSVs and displays the tables. The implementation covers feasible assortment selection, A2C updates, customer-response evaluation, and resource accounting.
 
 The [MIT License](LICENSE) applies to the released software and its documentation. The result summaries accompany this research artifact. Access to the underlying platform interaction datasets follows their respective provider terms.

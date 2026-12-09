@@ -1,0 +1,15 @@
+Panel,Protocol,Metric,Expedia30 revenue/day,Head revenue/search,Regular revenue/search,Cold revenue/search,Overall,Q-Head,Q-Regular,Q-Cold,Q-Unseen
+Panel A. Expedia: Booking-Depleted Hotel Inventory,,Resource change (q),2→4,1→4,1→4,1→4,,,,,
+Panel A. Expedia: Booking-Depleted Hotel Inventory,FZ,Full revenue change (%),+33.70,+18.93,+7.64,+7.30,,,,,
+Panel A. Expedia: Booking-Depleted Hotel Inventory,FZ,Full S/R - Base Gap at reference,214.72,17.35,12.76,6.88,,,,,
+Panel A. Expedia: Booking-Depleted Hotel Inventory,FZ,Full S/R - Base Gap after expansion,332.80,6.79,12.95,11.91,,,,,
+Panel A. Expedia: Booking-Depleted Hotel Inventory,CS,Full revenue change (%),+53.93,+23.93,+36.08,+37.77,,,,,
+Panel A. Expedia: Booking-Depleted Hotel Inventory,CS,Full S/R - Base Gap at reference,227.04,17.35,14.70,18.64,,,,,
+Panel A. Expedia: Booking-Depleted Hotel Inventory,CS,Full S/R - Base Gap after expansion,988.76,2.56,11.80,6.46,,,,,
+Panel B. KuaiSearch: Display-Depleted Product Exposure,,Resource change (ρ),,,,,1→1.5,1→1.5,1→1.5,1→1.5,1→1.5
+Panel B. KuaiSearch: Display-Depleted Product Exposure,FZ,Full revenue change (%),,,,,+13.71,+11.22,+27.97,+24.60,+10.79
+Panel B. KuaiSearch: Display-Depleted Product Exposure,FZ,Full S/R - Base Gap at reference,,,,,367.04,295.14,179.31,23.33,100.24
+Panel B. KuaiSearch: Display-Depleted Product Exposure,FZ,Full S/R - Base Gap after expansion,,,,,100.18,303.48,200.62,7.76,1.43
+Panel B. KuaiSearch: Display-Depleted Product Exposure,CS,Full revenue change (%),,,,,+5.08,+16.30,+26.17,+19.17,+7.33
+Panel B. KuaiSearch: Display-Depleted Product Exposure,CS,Full S/R - Base Gap at reference,,,,,398.04,295.14,489.27,302.29,295.10
+Panel B. KuaiSearch: Display-Depleted Product Exposure,CS,Full S/R - Base Gap after expansion,,,,,88.19,296.60,326.50,96.14,97.21

@@ -1,10 +1,9 @@
-Panel,Setting,Capacity shift,Full rev. growth (%),Gap at ref.,Gap at max,Target y_c,Min. cap. (Base / Full),Full rev. at min. cap.
-"Panel A. Expedia: Booking-Depleted Hotel Inventory (q ∈{1,2,3,4})",Expedia30,q: 2→ 4,+33.70,+214.72,+332.80,10805.42,4 / 3,11293.77
-"Panel A. Expedia: Booking-Depleted Hotel Inventory (q ∈{1,2,3,4})",Expedia Head,q: 1→ 4,+18.93,+17.35,+6.79,134.28,4 / 2,137.71
-"Panel A. Expedia: Booking-Depleted Hotel Inventory (q ∈{1,2,3,4})",Expedia Regular,q: 1→ 4,+7.64,+12.76,+12.95,120.38,4 / 1,123.87
-"Panel A. Expedia: Booking-Depleted Hotel Inventory (q ∈{1,2,3,4})",Expedia Cold,q: 1→ 4,+7.30,+6.88,+11.91,100.49,4 / 1,104.75
-"Panel B. KuaiSearch: Display-Depleted Product Exposure (ρ∈{0.50,0.75,1.00,1.25,1.50})",Overall,ρ: 1→ 1.5,+13.71,+367.04,+100.18,4833.86,1.50 / 1.50,4934.04
-"Panel B. KuaiSearch: Display-Depleted Product Exposure (ρ∈{0.50,0.75,1.00,1.25,1.50})",Q-Head,ρ: 1→ 1.5,+11.22,+295.14,+303.48,5139.49,1.50 / 1.50,5442.97
-"Panel B. KuaiSearch: Display-Depleted Product Exposure (ρ∈{0.50,0.75,1.00,1.25,1.50})",Q-Regular,ρ: 1→ 1.5,+27.97,+179.31,+200.62,6066.31,1.50 / 1.25,6106.50
-"Panel B. KuaiSearch: Display-Depleted Product Exposure (ρ∈{0.50,0.75,1.00,1.25,1.50})",Q-Cold,ρ: 1→ 1.5,+24.60,+23.33,+7.76,1761.38,1.50 / 1.50,1769.14
-"Panel B. KuaiSearch: Display-Depleted Product Exposure (ρ∈{0.50,0.75,1.00,1.25,1.50})",Q-Unseen,ρ: 1→ 1.5,+10.79,+100.24,+1.43,1570.64,1.50 / 1.50,1572.07
+Panel,Method/Scenario,30 Hotels revenue/day Mean,30 Hotels revenue/day SD,Head revenue/search Mean,Head revenue/search SD,Regular revenue/search Mean,Regular revenue/search SD,Cold revenue/search Mean,Cold revenue/search SD,Overall Mean,Overall SD,Q-Head Mean,Q-Head SD,Q-Regular Mean,Q-Regular SD,Q-Cold Mean,Q-Cold SD,Q-Unseen Mean,Q-Unseen SD
+Panel A. Expedia: Booking-Depleted Hotel Inventory,A2C Transformer,8093.58,34.55,101.27,2.06,102.35,2.41,76.60,3.47,,,,,,,,,,
+Panel A. Expedia: Booking-Depleted Hotel Inventory,Qwen + S-only,8195.24,61.64,112.62,1.76,108.80,1.27,86.99,2.22,,,,,,,,,,
+Panel A. Expedia: Booking-Depleted Hotel Inventory,Qwen + R-only,8295.63,37.10,111.73,1.91,112.71,0.96,90.27,3.27,,,,,,,,,,
+Panel A. Expedia: Booking-Depleted Hotel Inventory,Qwen + S/R,8320.62,50.59,118.62,0.55,117.05,0.26,95.24,0.70,,,,,,,,,,
+Panel B. KuaiSearch: Display-Depleted Product Exposure,A2C Transformer,,,,,,,,,3951.96,0.99,4598.88,15.98,5708.23,18.13,3218.12,11.54,3197.64,4.84
+Panel B. KuaiSearch: Display-Depleted Product Exposure,Qwen + S-only,,,,,,,,,4155.42,8.19,4629.75,16.71,5987.64,18.15,3226.35,9.24,3219.65,6.18
+Panel B. KuaiSearch: Display-Depleted Product Exposure,Qwen + R-only,,,,,,,,,4219.43,5.14,4678.19,14.92,5874.13,17.19,3221.98,6.18,3213.34,6.56
+Panel B. KuaiSearch: Display-Depleted Product Exposure,Qwen + S/R,,,,,,,,,4350.00,40.06,4894.02,16.99,6197.50,19.38,3520.41,7.21,3492.74,7.36

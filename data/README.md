@@ -7,4 +7,4 @@
 | KuaiSearch Overall and query tiers | [KuaiSearch-Lite release](https://github.com/benchen4395/KuaiSearch) |
 
 - [Train, validation, and test counts and support definitions](../results/table-02.csv)
-- [Operating metrics and reported results](../reproduce_results.ipynb#table-3)
+- [Operating metrics and reported results](../reproduce_results.ipynb#table-3-main-operating-performance)
